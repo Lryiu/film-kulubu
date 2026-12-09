@@ -14,7 +14,7 @@ Bu dosya sitede yayımlanmaz; bu depoda çalışacak her yeni sohbet için bir d
 ## Sitenin yapısı
 
 - `index.html`: ana sayfa ve arşiv. Arşiv `data/seanslar.json`dan okunur.
-- `data/seanslar.json`: her okumanın kaydı (no, film, tarih, katılımcı sayısı, Spotify linki, görsel, metin). Metinlerin imzası "~ MESAFE Film Kulübü".
+- `data/seanslar.json`: her okumanın kaydı (no, film, tarih, katılımcı sayısı, süre, `kulupPuani`, `imdbPuani`, Spotify linki, görsel, metin). Puanlar kartlarda ve seans sayfalarında "Kulüp · IMDb" olarak görünür; metinlerin sonunda kısa bir "Puan turu" paragrafı var (Buğday'da "Biz mi, IMDb mi?"). Metinlerin imzası "~ MESAFE Film Kulübü".
 - `build-seans.js`: her yayında her seans için `/seans/<film-adi>/` sayfasını ve `sitemap.xml`i üretir. Yeni bir statik sayfa eklenirse sitemap listesine de eklenmeli.
 - `rehber/`, `manifesto/`, `uyelerimiz/`: statik sayfalar. Menü bu sayfaların her birinde ve `index.html`de elle yazılıdır; menü değişirse hepsi güncellenmeli.
 - `data/uyeler.json`: üye listesi (aşağıda).
@@ -39,6 +39,8 @@ Bu dosya sitede yayımlanmaz; bu depoda çalışacak her yeni sohbet için bir d
 - Liste sırası: unvan, sonra katılım sayısı, sonra alfabe. Sitede tablo yok; kartlar ve ikonlar (bilet: katıldı, fincan: izinli, üstü çizili mesaj: dönüş yapmadı).
 
 ## Bekleyen işler
+
+- **Sıradaki filmler (rehber)**: Aralık 2026'da önerenleriyle yeniden sıralandı. Kural: hiç filmi gösterilmemiş olan öne, sonra ikinci filmler (ilk filmi daha erken gösterilen önce), arka arkaya aynı kişi ve arka arkaya Türk filmi olmasın. Seyirci önerir (havuza), müdavim seçer. Mert'in önerisi Kağıt (Sinan Çetin, 2010) şimdilik bekletiliyor. Öneri beklenenler: Ayşe Melis, Emrah.
 
 - **Mommy (5. okuma)**: 29 Ekim 2026'da yapıldı, seans sayfası eklendi.
 - **Witness for the Prosecution (6. okuma)**: 18 Kasım 2026'da yapıldı (7 kişi, 67 dk.), seans sayfası eklendi. Filmi Çağlar seçti (`sectigi: [6]`), kulüp puanı 9,8 (IMDb 8,4). Katılım işlendi (Elif Sıla ve Mert izinli, Gülpembe dönüş yok); Spotify bölüm linki eklendi.

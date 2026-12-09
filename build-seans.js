@@ -148,6 +148,7 @@ ${jsonLd(ld)}
   h1{font-family:'Fraunces', serif; font-weight:500; font-size:clamp(30px,4vw,46px); line-height:1.1; margin-top:14px;}
   .meta{display:flex; flex-wrap:wrap; gap:10px 24px; font-family:'Space Mono', monospace; font-size:12px; color:var(--cream-dim); margin-top:22px; padding:18px 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);}
   .meta b{color:var(--cream); font-weight:400;}
+  .meta b.puan{color:var(--amber);}
   .poster{width:100%; max-height:360px; object-fit:cover; object-position:center 20%; border-radius:2px; border:1px solid var(--rule); margin-bottom:8px; display:block;}
   .podcast{margin-top:28px; padding:18px 20px; background:var(--ink-2); border:1px solid var(--rule); border-radius:2px; font-family:'Space Mono', monospace; font-size:12px; word-break:break-all; overflow-wrap:anywhere; line-height:1.7;}
   .body-text{margin-top:36px; font-size:18px; line-height:1.8; color:var(--cream);}
@@ -184,6 +185,7 @@ ${jsonLd(ld)}
     <span>Yönetmen: <b>${esc(s.yonetmen || '—')}</b></span>
     <span>Katılımcılar: <b>${esc(s.katilimci || '—')} kişi</b></span>
     <span>Süre: <b>${esc(s.sure || '—')}</b></span>
+    ${s.kulupPuani != null && s.kulupPuani !== '' ? `<span>Kulüp puanı: <b class="puan">${esc(Number(s.kulupPuani).toFixed(1).replace('.', ','))}</b> · IMDb: <b>${esc(s.imdbPuani != null && s.imdbPuani !== '' ? Number(s.imdbPuani).toFixed(1).replace('.', ',') : '—')}</b></span>` : ''}
   </div>
   ${s.podcastUrl ? `<div class="podcast">🎧 <a href="${esc(s.podcastUrl)}" target="_blank" rel="noopener">Bu seansın kaydını dinle →</a></div>` : ''}
   <div class="body-text">${s.metin || '<p>Bu seans için henüz bir metin eklenmedi.</p>'}</div>

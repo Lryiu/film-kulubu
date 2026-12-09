@@ -91,6 +91,17 @@
     <label for="sure">Kayıt süresi</label>
     <input id="sure" type="text" placeholder="Örn. 52 dk">
 
+    <div class="row">
+      <div>
+        <label for="kulupPuani">Kulüp puanı (ortalama)</label>
+        <input id="kulupPuani" type="text" inputmode="decimal" placeholder="Örn. 8,5">
+      </div>
+      <div>
+        <label for="imdbPuani">IMDb puanı</label>
+        <input id="imdbPuani" type="text" inputmode="decimal" placeholder="Örn. 7,3">
+      </div>
+    </div>
+
     <label for="podcastUrl">Podcast / kayıt linki</label>
     <input id="podcastUrl" type="url" placeholder="https://...">
 
@@ -107,6 +118,11 @@
 
 <script>
   let sessionPw = null;
+  function puanOku(id){
+    const v = document.getElementById(id).value.trim().replace(',', '.');
+    const n = parseFloat(v);
+    return isNaN(n) ? null : n;
+  }
 
   function unlock(){
     const pw = document.getElementById('pw').value;
@@ -140,6 +156,8 @@
       tarih: document.getElementById('tarih').value,
       katilimci: Number(document.getElementById('katilimci').value) || null,
       sure: document.getElementById('sure').value,
+      kulupPuani: puanOku('kulupPuani'),
+      imdbPuani: puanOku('imdbPuani'),
       podcastUrl: document.getElementById('podcastUrl').value,
       gorselUrl: document.getElementById('gorselUrl').value,
       metin: metinParagraflar,

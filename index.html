@@ -102,6 +102,9 @@
   .ticket-info h1{font-size:38px; margin-top:4px;}
   .ticket-meta{display:flex; flex-wrap:wrap; gap:10px 26px; font-family:'Space Mono', monospace; font-size:12px; color:var(--cream-dim); padding-top:6px; border-top:1px solid var(--rule);}
   .ticket-meta span b{color:var(--cream); font-weight:400;}
+  .ticket-meta .puan b{color:var(--amber);}
+  .frame .fpuan{font-family:'Space Mono', monospace; font-size:11px; color:var(--cream-dim); margin-top:6px; letter-spacing:0.04em;}
+  .frame .fpuan b{color:var(--amber); font-weight:400;}
   .ticket-cta{display:flex; gap:14px; margin-top:8px; flex-wrap:wrap;}
   .btn{font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; padding:13px 22px; border-radius:2px; border:1px solid var(--rule-strong); transition:all .2s; cursor:pointer; background:none; color:var(--cream);}
   .btn-solid{background:var(--amber); color:var(--ink); border-color:var(--amber);}
@@ -232,6 +235,9 @@
     return map;
   }
 
+  const puanYaz = n => (n == null || n === '' || isNaN(Number(n))) ? '—' : Number(n).toFixed(1).replace('.', ',');
+  const puanVar = s => s.kulupPuani != null && s.kulupPuani !== '';
+
   async function boot(){
     let data;
     try{
@@ -260,6 +266,7 @@
           <span>Yönetmen: <b>${guncel.yonetmen || '—'}</b></span>
           <span>Katılımcılar: <b>${guncel.katilimci || '—'} kişi</b></span>
           <span>Süre: <b>${guncel.sure || '—'}</b></span>
+          ${puanVar(guncel) ? `<span class="puan">Kulüp: <b>${puanYaz(guncel.kulupPuani)}</b> · IMDb: ${puanYaz(guncel.imdbPuani)}</span>` : ''}
         </div>
         <div class="ticket-cta">
           <a class="btn btn-solid" href="${href(guncel)}">Metni Oku</a>
@@ -277,6 +284,7 @@
           <div class="fbody">
             <div class="fno">№ ${String(s.no).padStart(3,'0')}</div>
             <h3>${s.baslik}</h3>
+            ${puanVar(s) ? `<div class="fpuan">Kulüp <b>${puanYaz(s.kulupPuani)}</b> · IMDb ${puanYaz(s.imdbPuani)}</div>` : ''}
           </div>
           <div class="fdate">${fmtTarih(s.tarih)}</div>
           <div class="arrow">Oku →</div>

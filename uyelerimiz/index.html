@@ -88,6 +88,8 @@
   .card{padding:16px 18px; background:var(--ink-2); border:1px solid var(--rule); border-radius:2px;}
   .card.kurucu{border-color:var(--amber);}
   .card.bekliyor{opacity:0.45;}
+  .card.anisina{opacity:0.62; filter:grayscale(1); background:transparent;}
+  .card .yasam{font-family:'Space Mono', monospace; font-size:9.5px; letter-spacing:0; white-space:nowrap; color:var(--cream-dim); margin-top:10px;}
   .card .top{display:flex; justify-content:space-between; align-items:flex-start; gap:8px;}
   .card .ad{font-family:'Fraunces', serif; font-size:19px; line-height:1.25; font-weight:500;}
   .pill{font-family:'Space Mono', monospace; font-size:10px; letter-spacing:0.08em; text-transform:uppercase; padding:3px 8px; border-radius:2px; white-space:nowrap; border:1px solid var(--rule-strong); color:var(--cream-dim);}
@@ -195,8 +197,8 @@
     var kd = kademe(k);
     return { u: u, seri: seri, k: k, iz: iz, d: d, kd: kd,
       tam: k > 0 && k === seri.length,
-      dustu: son2.length === 2 && sessiz === 2 && !u.sonSans,
-      bekliyor: sessiz >= 1 && !(son2.length === 2 && sessiz === 2 && !u.sonSans) };
+      dustu: !u.vefat && son2.length === 2 && sessiz === 2 && !u.sonSans,
+      bekliyor: !u.vefat && sessiz >= 1 && !(son2.length === 2 && sessiz === 2 && !u.sonSans) };
   }
 
   function kart(x){
@@ -216,15 +218,16 @@
       ozet = p.join(' · ');
     }
     var ilerleme = '';
-    if (!u.kurucu && !x.bekliyor && x.kd < KADEME.length - 1) {
+    if (!u.kurucu && !u.vefat && !x.bekliyor && x.kd < KADEME.length - 1) {
       var sonraki = KADEME[x.kd + 1], kalan = sonraki.min - x.k;
       var YONELME = { 'Seyirci': "Seyirci'ye", 'Müdavim': "Müdavim'e", 'Sinefil': "Sinefil'e", 'Loca': "Loca'ya" };
       ilerleme = '<p class="ilerleme">' + YONELME[sonraki.ad] + ' ' + kalan + ' okuma kaldı</p>';
     }
-    return '<div class="card' + (u.kurucu ? ' kurucu' : '') + (x.bekliyor ? ' bekliyor' : '') + '">' +
+    return '<div class="card' + (u.kurucu ? ' kurucu' : '') + (x.bekliyor ? ' bekliyor' : '') + (u.vefat ? ' anisina' : '') + '">' +
       '<div class="top"><span class="ad">' + esc(u.ad) + '</span><span class="pill' + (ust ? ' ust' : '') + '">' + unvan + '</span></div>' +
       (x.tam && !u.kurucu && x.seri.length > 1 ? '<p class="kupa"><i class="ti ti-trophy" aria-hidden="true"></i>Tam kadro</p>' : '') +
-      '<div class="icons">' + ik + '</div><p class="ozet">' + ozet + '</p>' + ilerleme + '</div>';
+      '<div class="icons">' + ik + '</div><p class="ozet">' + ozet + '</p>' + ilerleme +
+      (u.vefat ? '<p class="yasam">' + esc(u.vefat) + '</p>' : '') + '</div>';
   }
 
   fetch('/data/uyeler.json', { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(data){
@@ -232,11 +235,13 @@
     var hepsi = data.uyeler.map(function(u){ return hesapla(u, ok); }).filter(function(x){ return !x.dustu; });
     var sira = function(a, b){ return (b.kd - a.kd) || (b.k - a.k) || a.u.ad.localeCompare(b.u.ad, 'tr'); };
     var kurucu = hepsi.filter(function(x){ return x.u.kurucu; });
-    var aktif = hepsi.filter(function(x){ return !x.u.kurucu && !x.bekliyor; }).sort(sira);
-    var bekl = hepsi.filter(function(x){ return !x.u.kurucu && x.bekliyor; }).sort(sira);
+    var aktif = hepsi.filter(function(x){ return !x.u.kurucu && !x.u.vefat && !x.bekliyor; }).sort(sira);
+    var bekl = hepsi.filter(function(x){ return !x.u.kurucu && !x.u.vefat && x.bekliyor; }).sort(sira);
+    var anisina = hepsi.filter(function(x){ return x.u.vefat; });
     var h = '<div class="founder cards">' + kurucu.map(kart).join('') + '</div>';
     h += '<div class="cards">' + aktif.map(kart).join('') + '</div>';
     if (bekl.length) h += '<div class="ayrac">Dönüş bekleniyor</div><div class="cards">' + bekl.map(kart).join('') + '</div>';
+    if (anisina.length) h += '<div class="ayrac">Anısına</div><div class="cards">' + anisina.map(kart).join('') + '</div>';
     document.getElementById('uyeler').innerHTML = h;
   }).catch(function(){
     document.getElementById('uyeler').innerHTML = '<p class="hata">Liste şu an yüklenemedi. Sayfayı yenilemeyi dene.</p>';

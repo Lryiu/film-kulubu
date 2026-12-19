@@ -17,7 +17,7 @@
     { "ad": "Gülpembe Aydın", "durum": { "4": "d", "5": "d", "6": "d" } },
     { "ad": "İbrahim Ozan Ceberut", "durum": { "2": "k", "3": "k", "4": "k", "5": "i", "6": "k" } },
     { "ad": "Mert Çelik", "durum": { "1": "k", "2": "d", "3": "d", "4": "d", "5": "i", "6": "i" } },
-    { "ad": "Taha Altaylı", "durum": { "2": "k", "3": "i", "4": "k", "5": "k", "6": "k" } },
+    { "ad": "Taha Altaylı", "vefat": "05 Ocak 1966 – 10 Aralık 2026", "durum": { "2": "k", "3": "i", "4": "k", "5": "k", "6": "k" } },
     { "ad": "Yusuf Gazve Katırcıoğlu", "durum": { "4": "k", "5": "k", "6": "k" } }
   ]
 }

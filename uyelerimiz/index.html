@@ -83,6 +83,10 @@
   .legend{margin-top:22px; display:flex; flex-wrap:wrap; gap:8px 22px; font-family:'Space Mono', monospace; font-size:11px; letter-spacing:0.04em; color:var(--cream-dim);}
   .legend i{font-size:16px; vertical-align:-3px; margin-right:4px;}
   .k{color:var(--amber);} .iz{color:var(--cream-dim);} .dy{color:rgba(237,231,216,0.32);}
+  .serit{display:grid; grid-template-columns:repeat(15,11px); gap:3px; margin-top:12px;}
+  .serit span, .legend .sw{display:block; width:11px; height:11px; border-radius:1px;}
+  .legend .sw{display:inline-block; vertical-align:-1px; margin-right:6px;}
+  .s-k{background:var(--amber);} .s-i{background:#4A5156;} .s-d{background:#B4473A;}
   .founder{margin-top:22px;}
   .cards{margin-top:12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:12px;}
   .card{padding:16px 18px; background:var(--ink-2); border:1px solid var(--rule); border-radius:2px;}
@@ -135,9 +139,9 @@
   <section id="liste">
     <h2>Liste</h2>
     <div class="legend">
-      <span><i class="ti ti-ticket k" aria-hidden="true"></i>Katıldı</span>
-      <span><i class="ti ti-coffee iz" aria-hidden="true"></i>İzinli</span>
-      <span><i class="ti ti-message-off dy" aria-hidden="true"></i>Dönüş yapmadı</span>
+      <span><span class="sw s-k" aria-hidden="true"></span>Katıldı</span>
+      <span><span class="sw s-i" aria-hidden="true"></span>İzinli</span>
+      <span><span class="sw s-d" aria-hidden="true"></span>Dönüş yapmadı</span>
     </div>
     <div id="uyeler"><p class="hata">Liste yükleniyor…</p></div>
   </section>
@@ -204,9 +208,10 @@
   function kart(x){
     var u = x.u, ust = u.kurucu || x.kd >= 2;
     var unvan = u.kurucu ? 'Kurucu' : KADEME[x.kd].ad;
-    var ik = x.seri.length ? x.seri.map(function(s){
-      var t = IKON[s.d]; return '<i class="ti ' + t[0] + ' ' + t[1] + '" title="' + esc(s.o.film + ' · ' + t[2]) + '" aria-label="' + esc(s.o.film + ': ' + t[2]) + '"></i>';
-    }).join('') : '<i class="ti ti-sparkles iz" aria-hidden="true"></i>';
+    var ik = x.seri.length ? '<div class="serit">' + x.seri.map(function(s){
+      var t = IKON[s.d], et = s.o.no + '. okuma · ' + s.o.film + ' · ' + t[2];
+      return '<span class="s-' + s.d + '" title="' + esc(et) + '" aria-label="' + esc(et) + '"></span>';
+    }).join('') + '</div>' : '<div class="icons"><i class="ti ti-sparkles iz" aria-hidden="true"></i></div>';
     var ozet;
     if (u.kurucu) ozet = 'Her okumanın ana moderatörü';
     else if (!x.k && !x.bekliyor) ozet = 'İlk okumasını bekliyoruz';
@@ -226,7 +231,7 @@
     return '<div class="card' + (u.kurucu ? ' kurucu' : '') + (x.bekliyor ? ' bekliyor' : '') + (u.vefat ? ' anisina' : '') + '">' +
       '<div class="top"><span class="ad">' + esc(u.ad) + '</span><span class="pill' + (ust ? ' ust' : '') + '">' + unvan + '</span></div>' +
       (x.tam && !u.kurucu && x.seri.length > 1 ? '<p class="kupa"><i class="ti ti-trophy" aria-hidden="true"></i>Tam kadro</p>' : '') +
-      '<div class="icons">' + ik + '</div><p class="ozet">' + ozet + '</p>' + ilerleme +
+      ik + '<p class="ozet">' + ozet + '</p>' + ilerleme +
       (u.vefat ? '<p class="yasam">' + esc(u.vefat) + '</p>' : '') + '</div>';
   }
 

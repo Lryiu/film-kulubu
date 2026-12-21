@@ -213,9 +213,9 @@
       return '<span class="s-' + s.d + '" title="' + esc(et) + '" aria-label="' + esc(et) + '"></span>';
     }).join('') + '</div>' : '<div class="icons"><i class="ti ti-sparkles iz" aria-hidden="true"></i></div>';
     var ozet;
-    if (u.kurucu) ozet = 'Her okumanın ana moderatörü';
+    if (u.kurucu) ozet = 'Moderatör';
     else if (!x.k && !x.bekliyor) ozet = 'İlk okumasını bekliyoruz';
-    else if (x.tam && x.k > 1) ozet = 'Katıldığından beri her okumada';
+    else if (x.tam && x.k > 1) ozet = 'Kulübün demirbaşı';
     else {
       var p = x.k ? [x.k + ' okumada'] : [];
       if (x.bekliyor && x.d) p.push(x.d + ' kez dönüş yapmadı');

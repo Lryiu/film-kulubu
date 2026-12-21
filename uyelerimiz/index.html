@@ -217,7 +217,7 @@
     else if (!x.k && !x.bekliyor) ozet = 'İlk okumasını bekliyoruz';
     else if (x.tam && x.k > 1) ozet = 'Kulübün demirbaşı';
     else {
-      var p = x.k ? [x.k + ' okumada'] : [];
+      var p = x.k ? [x.k + ' okuma'] : [];
       if (x.bekliyor && x.d) p.push(x.d + ' kez dönüş yapmadı');
       else if (x.iz) p.push(x.iz + ' kez izinli');
       ozet = p.join(' · ');

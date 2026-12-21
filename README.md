@@ -36,7 +36,7 @@ Bu dosya sitede yayımlanmaz; bu depoda çalışacak her yeni sohbet için bir d
 - Son iki okumanın birinde `d` olan üye silik halde "Dönüş bekleniyor"a iner, hakları askıdadır. İkisinde de `d` olan listeden (ve WhatsApp grubundan) düşer. Döndüğünde geçmişiyle geri gelir.
 - `sonSans: true`: kurallar 30 Ekim 2026'da yayına girdiği için bir kereye mahsus düşmeyip "Dönüş bekleniyor"da kalır.
 - Mehdi Doğan ve Habibe Bıyıklı artık kulüpte değil; listede adları geçmez.
-- Liste sırası: unvan, sonra katılım sayısı, sonra alfabe. Sitede tablo yok; kartlar ve ikonlar (bilet: katıldı, fincan: izinli, üstü çizili mesaj: dönüş yapmadı).
+- Liste sırası: unvan, sonra katılım sayısı, sonra alfabe. Sitede tablo yok; kartlarda her okuma bir renkli kutucuk (sarı: katıldı, gri: izinli, kırmızı: dönüş yapmadı), şerit 15 kutucukta bir alt satıra geçer, üstüne gelince "7. okuma · Beynelmilel · izinli" gibi bilgi çıkar (Aralık 2026).
 
 ## Bekleyen işler
 

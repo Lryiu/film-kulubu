@@ -6,18 +6,19 @@
     { "no": 3, "film": "Buğday" },
     { "no": 4, "film": "Reservoir Dogs" },
     { "no": 5, "film": "Mommy" },
-    { "no": 6, "film": "Witness for the Prosecution" }
+    { "no": 6, "film": "Witness for the Prosecution" },
+    { "no": 7, "film": "Beynelmilel" }
   ],
   "uyeler": [
-    { "ad": "Lryiu", "kurucu": true, "durum": { "1": "k", "2": "k", "3": "k", "4": "k", "5": "k", "6": "k" } },
-    { "ad": "Ayşe Melis", "durum": { "1": "k", "2": "k", "3": "k", "4": "i", "5": "i", "6": "k" } },
-    { "ad": "Çağlar Acar", "sectigi": [6], "durum": { "2": "k", "3": "k", "4": "k", "5": "k", "6": "k" } },
-    { "ad": "Emrah Sakallıoğlu", "durum": { "5": "i", "6": "k" } },
-    { "ad": "Elif Sıla Gönen", "durum": { "4": "k", "5": "i", "6": "i" } },
-    { "ad": "Gülpembe Aydın", "durum": { "4": "d", "5": "d", "6": "d" } },
-    { "ad": "İbrahim Ozan Ceberut", "durum": { "2": "k", "3": "k", "4": "k", "5": "i", "6": "k" } },
-    { "ad": "Mert Çelik", "durum": { "1": "k", "2": "d", "3": "d", "4": "d", "5": "i", "6": "i" } },
+    { "ad": "Lryiu", "kurucu": true, "durum": { "1": "k", "2": "k", "3": "k", "4": "k", "5": "k", "6": "k", "7": "k" } },
+    { "ad": "Ayşe Melis", "durum": { "1": "k", "2": "k", "3": "k", "4": "i", "5": "i", "6": "k", "7": "i" } },
+    { "ad": "Çağlar Acar", "sectigi": [6], "durum": { "2": "k", "3": "k", "4": "k", "5": "k", "6": "k", "7": "k" } },
+    { "ad": "Emrah Sakallıoğlu", "durum": { "5": "i", "6": "k", "7": "k" } },
+    { "ad": "Elif Sıla Gönen", "durum": { "4": "k", "5": "i", "6": "i", "7": "i" } },
+    { "ad": "Gülpembe Aydın", "durum": { "4": "d", "5": "d", "6": "d", "7": "d" } },
+    { "ad": "İbrahim Ozan Ceberut", "durum": { "2": "k", "3": "k", "4": "k", "5": "i", "6": "k", "7": "k" } },
+    { "ad": "Mert Çelik", "durum": { "1": "k", "2": "d", "3": "d", "4": "d", "5": "i", "6": "i", "7": "i" } },
     { "ad": "Taha Altaylı", "vefat": "05 Ocak 1966 – 10 Aralık 2026", "durum": { "2": "k", "3": "i", "4": "k", "5": "k", "6": "k" } },
-    { "ad": "Yusuf Gazve Katırcıoğlu", "durum": { "4": "k", "5": "k", "6": "k" } }
+    { "ad": "Yusuf Gazve Katırcıoğlu", "durum": { "4": "k", "5": "k", "6": "k", "7": "k" } }
   ]
 }

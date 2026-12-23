@@ -44,7 +44,7 @@ Bu dosya sitede yayımlanmaz; bu depoda çalışacak her yeni sohbet için bir d
 
 - **Mommy (5. okuma)**: 29 Ekim 2026'da yapıldı, seans sayfası eklendi.
 - **Witness for the Prosecution (6. okuma)**: 18 Kasım 2026'da yapıldı (7 kişi, 67 dk.), seans sayfası eklendi. Filmi Çağlar seçti (`sectigi: [6]`), kulüp puanı 9,8 (IMDb 8,4). Katılım işlendi (Elif Sıla ve Mert izinli, Gülpembe dönüş yok); Spotify bölüm linki eklendi.
-- **Beynelmilel (7. okuma)**: 21 Aralık 2026'da yapıldı (5 kişi: Emrah, Yusuf, Ozan, Çağlar, Lryiu; Ayşe, Elif ve Mert haber verdi, izinli). Kulüp puanı 7,2 (IMDb 7,2). Seans sayfası eklendi, rehberdeki sıradan çıkarıldı. Filmi Taha önermişti. Katılım işlendi, görsel depoya kondu (beynelmilel.jpg). Bekleyen: Spotify linki ve süre (Lryiu birlikte verecek).
+- **Beynelmilel (7. okuma)**: 21 Aralık 2026'da yapıldı (5 kişi: Emrah, Yusuf, Ozan, Çağlar, Lryiu; Ayşe, Elif ve Mert haber verdi, izinli). Kulüp puanı 7,2 (IMDb 7,2). Seans sayfası eklendi, rehberdeki sıradan çıkarıldı. Filmi Taha önermişti. Katılım işlendi, görsel depoya kondu (beynelmilel.jpg). Spotify linki ve süre (56 dk.) eklendi.
 - **Sıradaki filmler (22 Aralık 2026)**: La Haine ve The Selfish Giant (Emrah), Kum Kadın (Çağlar) rehbere eklendi; sıra: Apocalypse Now, Perfect Days, La Haine, Karanlıkta Islık Çalanlar, Hour of the Wolf, Gölge Oyunu, Holy Motors, Sen Aydınlatırsın Geceyi, Aşk Üzerine Kısa Bir Film, The Selfish Giant, Kum Kadın. Öneri beklenen: Ayşe Melis.
 - **Gülpembe Aydın**: 6. okumada da dönüş yapmadı; `sonSans` kaldırıldı, listeden düştü (kaydı duruyor, dönerse geçmişiyle geri gelir).
 - **Filmi kimin seçtiği**: geçmiş okumalarda bilinmiyor. Lryiu söylerse `sectigi` alanıyla kartlarda gösterilebilir (henüz sayfada gösterimi yok, eklenmesi gerekir).

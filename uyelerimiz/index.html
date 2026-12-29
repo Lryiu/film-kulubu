@@ -87,10 +87,8 @@
   .serit span, .legend .sw{display:block; width:11px; height:11px; border-radius:1px;}
   .legend .sw{display:inline-block; vertical-align:-1px; margin-right:6px;}
   .s-k{background:var(--amber);} .s-i{background:#4A5156;} .s-d{background:#B4473A;}
-  .founder{margin-top:22px;}
   .cards{margin-top:12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:12px;}
   .card{padding:16px 18px; background:var(--ink-2); border:1px solid var(--rule); border-radius:2px;}
-  .card.kurucu{border-color:var(--amber);}
   .card.bekliyor{opacity:0.45;}
   .card.anisina{opacity:0.62; filter:grayscale(1); background:transparent;}
   .card .yasam{font-family:'Space Mono', monospace; font-size:9.5px; letter-spacing:0; white-space:nowrap; color:var(--cream-dim); margin-top:10px;}
@@ -243,8 +241,7 @@
     var aktif = hepsi.filter(function(x){ return !x.u.kurucu && !x.u.vefat && !x.bekliyor; }).sort(sira);
     var bekl = hepsi.filter(function(x){ return !x.u.kurucu && !x.u.vefat && x.bekliyor; }).sort(sira);
     var anisina = hepsi.filter(function(x){ return x.u.vefat; });
-    var h = '<div class="founder cards">' + kurucu.map(kart).join('') + '</div>';
-    h += '<div class="cards">' + aktif.map(kart).join('') + '</div>';
+    var h = '<div class="cards" style="margin-top:22px;">' + aktif.concat(kurucu).map(kart).join('') + '</div>';
     if (bekl.length) h += '<div class="ayrac">Dönüş bekleniyor</div><div class="cards">' + bekl.map(kart).join('') + '</div>';
     if (anisina.length) h += '<div class="ayrac">Anısına</div><div class="cards">' + anisina.map(kart).join('') + '</div>';
     document.getElementById('uyeler').innerHTML = h;

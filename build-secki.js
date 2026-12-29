@@ -121,7 +121,8 @@ ${jsonLd(ld)}
   .bilgi .kunye{font-family:'Space Mono',monospace; font-size:12px; line-height:1.6; color:var(--amber); margin-top:10px;}
   .bilgi .hak{font-size:17.5px; line-height:1.65; color:#D3CCBB; margin-top:14px;}
   .bilgi blockquote{font-family:'Fraunces',serif; font-style:italic; font-size:28px; line-height:1.36; margin-top:28px;}
-  .dort .film:nth-child(3){grid-column-start:1;}
+  .dort .filmler{grid-template-columns:repeat(4,1fr); gap:48px 24px;}
+  .dort .kutu{padding:6px;} .dort .bilgi{padding-top:20px;} .dort .bilgi h3{font-size:20px;} .dort .bilgi .tr{font-size:16.5px;} .dort .bilgi .kunye{font-size:11px;} .dort .bilgi .hak{font-size:16px; line-height:1.6;}
   .tek .filmler{grid-template-columns:1fr;}
   .tek .film{display:grid; grid-template-columns:minmax(0,320px) 1fr; gap:52px; align-items:center;}
   .tek .bilgi{padding-top:0;} .tek .bilgi h3{font-size:39px;} .tek .bilgi .hak{margin-top:22px;}
@@ -130,6 +131,7 @@ ${jsonLd(ld)}
   footer .wrap{display:flex; justify-content:space-between; gap:12px 20px; flex-wrap:wrap;}
   footer a:hover{color:var(--amber);}
 
+  @media (max-width:1100px){ .dort .filmler{grid-template-columns:repeat(2,minmax(0,248px)); gap:52px 32px;} }
   @media (max-width:980px){
     .uye{grid-template-columns:1fr; gap:32px;} .giris{grid-template-columns:1fr; gap:14px;} .uye header{position:static;}
   }
@@ -137,7 +139,7 @@ ${jsonLd(ld)}
     .wrap{padding:0 22px;} .wordmark{font-size:17px;} .toplinks{gap:14px; font-size:10.5px;} .toplinks .gizle{display:none;}
     .giris{padding:56px 0 64px;}
     .uye{padding-bottom:84px;} .uye h2{font-size:29px;}
-    .filmler{grid-template-columns:1fr; gap:60px;} .kutu{max-width:280px;}
+    .filmler,.dort .filmler{grid-template-columns:1fr; gap:60px;} .dort .bilgi h3{font-size:26px;} .dort .bilgi .hak{font-size:17.5px;} .kutu{max-width:280px;}
     .tek .film{grid-template-columns:1fr; gap:26px;} .tek .bilgi h3{font-size:32px;} .bilgi blockquote{font-size:24px; margin-top:20px;}
   }
   @media (prefers-reduced-motion:reduce){ .kutu,.kutu > *{transition:none !important;} }

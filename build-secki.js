@@ -39,7 +39,7 @@ module.exports = function secki({ ROOT, OUT, SITE, esc, jsonLd }) {
         </div>
       </article>`;
   };
-  const uye = (u) => `<section class="uye${u.filmler.length === 1 ? ' tek' : ''}">
+  const uye = (u) => `<section class="uye${u.filmler.length === 1 ? ' tek' : u.filmler.length === 4 ? ' dort' : ''}">
       <header><span class="etiket">Öneren</span><h2>${esc(u.ad)}</h2></header>
       <div class="filmler">
       ${u.filmler.map(film).join('\n      ')}
@@ -121,6 +121,7 @@ ${jsonLd(ld)}
   .bilgi .kunye{font-family:'Space Mono',monospace; font-size:12px; line-height:1.6; color:var(--amber); margin-top:10px;}
   .bilgi .hak{font-size:17.5px; line-height:1.65; color:#D3CCBB; margin-top:14px;}
   .bilgi blockquote{font-family:'Fraunces',serif; font-style:italic; font-size:28px; line-height:1.36; margin-top:28px;}
+  .dort .film:nth-child(3){grid-column-start:1;}
   .tek .filmler{grid-template-columns:1fr;}
   .tek .film{display:grid; grid-template-columns:minmax(0,320px) 1fr; gap:52px; align-items:center;}
   .tek .bilgi{padding-top:0;} .tek .bilgi h3{font-size:39px;} .tek .bilgi .hak{margin-top:22px;}

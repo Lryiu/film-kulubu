@@ -25,7 +25,11 @@
     ] },
     { "ad": "Nilüfer Ş. Saykaloğlu", "filmler": [
       { "ad": "Poor Things", "turkce": "Zavallılar", "yonetmen": "Yorgos Lanthimos", "yil": 2023, "gorsel": "poor-things.jpg",
-        "hakkinda": "Bir cerrahın hayata döndürdüğü Bella, dünyayı sıfırdan öğreniyor. Utanmayı kimse öğretmediği için de aklına geleni söylüyor, canının istediğini yapıyor. Alasdair Gray’in romanından." }
+        "hakkinda": "Bir cerrahın hayata döndürdüğü Bella, dünyayı sıfırdan öğreniyor. Utanmayı kimse öğretmediği için de aklına geleni söylüyor, canının istediğini yapıyor. Alasdair Gray’in romanından." },
+      { "ad": "Anatomy of a Fall", "turkce": "Bir Düşüşün Anatomisi", "yonetmen": "Justine Triet", "yil": 2023, "gorsel": "anatomy-of-a-fall.jpg",
+        "hakkinda": "Kocası evin önünde ölü bulununca yazar Sandra cinayetle suçlanıyor. Mahkemede ölümden çok evlilikleri didikleniyor, tek tanık da görme engelli oğulları." },
+      { "ad": "Kinds of Kindness", "turkce": "Merhamet Hikayeleri", "yonetmen": "Yorgos Lanthimos", "yil": 2024, "gorsel": "kinds-of-kindness.jpg",
+        "hakkinda": "Aynı oyuncularla anlatılan üç ayrı hikâye. Hayatını patronuna bırakan bir adam, karısının yerine başkasının döndüğüne inanan bir polis, mucize arayan bir tarikat." }
     ] },
     { "ad": "Yusuf Gazve Katırcıoğlu", "filmler": [
       { "ad": "In the Name of the Father", "turkce": "Babam İçin", "yonetmen": "Jim Sheridan", "yil": 1993, "gorsel": "in-the-name-of-the-father.jpg",

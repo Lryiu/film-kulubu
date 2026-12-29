@@ -105,7 +105,7 @@ ${jsonLd(ld)}
   .uye{display:grid; grid-template-columns:230px 1fr; gap:56px; padding-bottom:120px;}
   .uye header{position:sticky; top:112px; align-self:start;}
   .etiket{font-family:'Space Mono',monospace; font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--amber);}
-  .uye h2{font-style:italic; font-size:42px; line-height:1.06; margin-top:12px;}
+  .uye h2{font-style:italic; font-size:30px; line-height:1.18; margin-top:12px;}
   .filmler{display:grid; grid-template-columns:repeat(3,1fr); gap:56px 36px;}
   .kutu{aspect-ratio:2/3; padding:7px; background:#222D33; border-radius:3px; box-shadow:0 0 0 1px rgba(237,231,216,.16), 0 0 44px 0 rgba(228,162,62,.1); transition:box-shadow 1.1s ease;}
   .kutu img,.kutu .yazi{display:block; width:100%; height:100%; border-radius:1px; transition:filter 1.1s ease;}
@@ -135,7 +135,7 @@ ${jsonLd(ld)}
   @media (max-width:640px){
     .wrap{padding:0 22px;} .wordmark{font-size:17px;} .toplinks{gap:14px; font-size:10.5px;} .toplinks .gizle{display:none;}
     .giris{padding:56px 0 64px;}
-    .uye{padding-bottom:84px;} .uye h2{font-size:36px;}
+    .uye{padding-bottom:84px;} .uye h2{font-size:29px;}
     .filmler{grid-template-columns:1fr; gap:60px;} .kutu{max-width:280px;}
     .tek .film{grid-template-columns:1fr; gap:26px;} .tek .bilgi h3{font-size:32px;} .bilgi blockquote{font-size:24px; margin-top:20px;}
   }

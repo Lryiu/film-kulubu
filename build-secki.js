@@ -123,7 +123,7 @@ ${jsonLd(ld)}
   .bilgi blockquote{font-family:'Fraunces',serif; font-style:italic; font-size:28px; line-height:1.36; margin-top:28px;}
   .tek .filmler{grid-template-columns:1fr;}
   .tek .film{display:grid; grid-template-columns:minmax(0,320px) 1fr; gap:52px; align-items:center;}
-  .tek .bilgi{padding-top:0;} .tek .bilgi h3{font-size:42px;} .tek .bilgi .hak{margin-top:22px;}
+  .tek .bilgi{padding-top:0;} .tek .bilgi h3{font-size:39px;} .tek .bilgi .hak{margin-top:22px;}
 
   footer{border-top:1px solid var(--rule); padding:36px 0 40px; font-family:'Space Mono',monospace; font-size:11px; letter-spacing:.06em; color:var(--cream-dim);}
   footer .wrap{display:flex; justify-content:space-between; gap:12px 20px; flex-wrap:wrap;}

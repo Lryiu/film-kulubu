@@ -14,6 +14,10 @@
       { "ad": "Incendies", "turkce": "İçimdeki Yangın", "yonetmen": "Denis Villeneuve", "yil": 2010, "gorsel": "incendies.jpg",
         "soz": "Ah, ilk izleyecek olanları kıskanacağım bir film. O popcorn gerçi boğazınızda kalıyor sonunda, öyle bir film.",
         "hakkinda": "İkiz kardeşler, annelerinin vasiyetini yerine getirmek için onun hiç anlatmadığı geçmişin peşine, Orta Doğu’ya gidiyor." }
+    ] },
+    { "ad": "Özlem Güneş", "filmler": [
+      { "ad": "En Değerli Hediye", "turkce": "La Plus Précieuse des Marchandises", "yonetmen": "Michel Hazanavicius", "yil": 2024, "gorsel": "en-degerli-hediye.jpg",
+        "hakkinda": "Savaşın ortasında, ormanda yaşayan yoksul bir oduncunun karısı, geçen trenlerin birinden atılmış bir bebek buluyor ve onu eve götürüyor. Jean-Claude Grumberg’in kitabından uyarlanan, az konuşan bir animasyon." }
     ] }
   ]
 }

@@ -39,7 +39,9 @@
     ] },
     { "ad": "Gamze Güçkıran Cossette", "filmler": [
       { "ad": "El Ángel Exterminador", "turkce": "Mahvedici Melek", "yonetmen": "Luis Buñuel", "yil": 1962, "gorsel": "el-angel-exterminador.jpg",
-        "hakkinda": "Şık bir davet bitiyor ama kimse salondan çıkamıyor. Kapı açık, önlerinde hiçbir engel yok. Günler geçtikçe yemek de nezaket de tükeniyor." }
+        "hakkinda": "Şık bir davet bitiyor ama kimse salondan çıkamıyor. Kapı açık, önlerinde hiçbir engel yok. Günler geçtikçe yemek de nezaket de tükeniyor." },
+      { "ad": "Mauvais Sang", "turkce": "Kötü Kan", "yonetmen": "Leos Carax", "yil": 1986, "gorsel": "mauvais-sang.jpg",
+        "hakkinda": "Sevmeden sevişenlere bulaşan bir hastalık var, çaresi de bir laboratuvarda kilitli. Onu çalmak için tutulan Alex, işi veren adamın sevgilisine âşık oluyor." }
     ] }
   ]
 }

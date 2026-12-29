@@ -116,7 +116,7 @@ ${jsonLd(ld)}
   .js .film:not(.yandi) .kutu{box-shadow:0 0 0 1px rgba(237,231,216,.1), 0 0 0 0 rgba(228,162,62,0);}
   .js .film:not(.yandi) .kutu > *{filter:brightness(.28) saturate(.5);}
   .bilgi{padding-top:26px;}
-  .bilgi h3{font-size:26px; line-height:1.15;}
+  .bilgi h3{font-size:26px; line-height:1.15; text-wrap:balance;}
   .bilgi .tr{font-style:italic; font-size:18px; line-height:1.4; color:var(--cream-dim); margin-top:4px;}
   .bilgi .kunye{font-family:'Space Mono',monospace; font-size:12px; line-height:1.6; color:var(--amber); margin-top:10px;}
   .bilgi .hak{font-size:17.5px; line-height:1.65; color:#D3CCBB; margin-top:14px;}

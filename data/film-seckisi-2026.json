@@ -1,0 +1,19 @@
+{
+  "_aciklama": "Film Seçkisi 2026. Her üye bir blok, altında önerdiği filmler. 'gorsel': film-seckisi-2026/ klasöründeki afiş dosyasının adı; dosya yoksa sayfa afiş yerine filmin adını yazar. 'soz': üyenin kendi cümlesi; varsa 'hakkinda' yerine o gösterilir.",
+  "yil": 2026,
+  "uyeler": [
+    { "ad": "Çağlar Acar", "filmler": [
+      { "ad": "Jagten", "turkce": "Onur Savaşı", "yonetmen": "Thomas Vinterberg", "yil": 2012, "gorsel": "jagten.jpg",
+        "hakkinda": "Anaokulunda çalışan Lucas, bir çocuğun söylediği yalanla bütün kasabanın karşısında kalıyor. Üstelik herkes çocuğu koruduğundan emin." },
+      { "ad": "1917", "yonetmen": "Sam Mendes", "yil": 2019, "gorsel": "1917.jpg",
+        "hakkinda": "İki genç asker, bir taburu tuzaktan kurtaracak emri sabaha kadar cephenin öbür ucuna yetiştirmek zorunda. Kamera yanlarından hiç ayrılmıyor." },
+      { "ad": "Kramer vs. Kramer", "turkce": "Kramer Kramer’e Karşı", "yonetmen": "Robert Benton", "yil": 1979, "gorsel": "kramer-vs-kramer.jpg",
+        "hakkinda": "Karısı evi terk edince Ted, doğru dürüst tanımadığı oğluyla baş başa kalıyor. Birbirlerine tam alışmışken velayet davası açılıyor." }
+    ] },
+    { "ad": "Nil Reyhan", "filmler": [
+      { "ad": "Incendies", "turkce": "İçimdeki Yangın", "yonetmen": "Denis Villeneuve", "yil": 2010, "gorsel": "incendies.jpg",
+        "soz": "Ah, ilk izleyecek olanları kıskanacağım bir film. O popcorn gerçi boğazınızda kalıyor sonunda, öyle bir film.",
+        "hakkinda": "İkiz kardeşler, annelerinin vasiyetini yerine getirmek için onun hiç anlatmadığı geçmişin peşine, Orta Doğu’ya gidiyor." }
+    ] }
+  ]
+}

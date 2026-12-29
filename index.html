@@ -124,6 +124,14 @@
   .joinbar p a{color:var(--amber);} .joinbar p a:hover{text-decoration:underline;}
   .joinbar .btn{white-space:nowrap;}
 
+  .secki{display:flex; align-items:center; justify-content:space-between; gap:18px 28px; margin-top:28px; padding:28px; border:1px solid var(--rule-strong); border-radius:2px; background:var(--ink-2); transition:border-color .25s;}
+  .secki:hover{border-color:var(--amber);}
+  .secki h2{font-size:32px; line-height:1.15; margin-top:10px;}
+  .secki h2 em{font-weight:400; color:var(--amber);}
+  .secki p{font-style:italic; font-size:17px; line-height:1.6; color:var(--cream-dim); margin-top:6px;}
+  .secki .git{font-family:'Space Mono', monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; white-space:nowrap; color:var(--amber);}
+  @media (max-width:700px){ .secki{flex-direction:column; align-items:flex-start; padding:24px 20px;} .secki h2{font-size:28px;} }
+
   .section{padding:80px 0;}
   .section-head{display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:44px; gap:24px; flex-wrap:wrap;}
   .section-head h2{font-size:34px;}
@@ -187,6 +195,14 @@
     </div>
     <a class="btn btn-solid" href="https://meet.google.com/xjk-eixj-ghq" target="_blank" rel="noopener">Buluşmaya katıl</a>
   </div>
+  <a class="secki" href="/film-seckisi-2026/">
+    <div>
+      <div class="eyebrow">Yıl Sonu</div>
+      <h2>Film Seçkisi <em>2026</em></h2>
+      <p>Üyelerimizin yıl biterken önerdiği filmler.</p>
+    </div>
+    <span class="git">Seçkiyi gör →</span>
+  </a>
 </div></section>
 
 <div class="sprocket"></div>
@@ -207,7 +223,7 @@
 
 <footer><div class="wrap">
   <div class="fmark">On beş günde bir seans, her seans bir bakış açısı.</div>
-  <div class="flinks"><a href="#arsiv">Arşiv</a><a href="/rehber/">Rehber</a><a href="/uyelerimiz/">Üyelerimiz</a><a href="/manifesto/">Manifesto</a><a href="https://meet.google.com/xjk-eixj-ghq" target="_blank" rel="noopener">Buluşmaya katıl</a><a href="https://open.spotify.com/show/1GaFAqQgvZM0wSgx0Sr8Cq" target="_blank" rel="noopener" lang="en">Spotify</a><a href="https://www.mesafe.pub" target="_blank" rel="noopener">MESAFE Dergi</a></div>
+  <div class="flinks"><a href="#arsiv">Arşiv</a><a href="/film-seckisi-2026/">Film Seçkisi 2026</a><a href="/rehber/">Rehber</a><a href="/uyelerimiz/">Üyelerimiz</a><a href="/manifesto/">Manifesto</a><a href="https://meet.google.com/xjk-eixj-ghq" target="_blank" rel="noopener">Buluşmaya katıl</a><a href="https://open.spotify.com/show/1GaFAqQgvZM0wSgx0Sr8Cq" target="_blank" rel="noopener" lang="en">Spotify</a><a href="https://www.mesafe.pub" target="_blank" rel="noopener">MESAFE Dergi</a></div>
   <div class="fcredit">Sunan: <a href="https://lryiu.com/" target="_blank" rel="noopener">Lryiu</a></div>
 </div></footer>
 

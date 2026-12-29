@@ -241,7 +241,7 @@
     var aktif = hepsi.filter(function(x){ return !x.u.kurucu && !x.u.vefat && !x.bekliyor; }).sort(sira);
     var bekl = hepsi.filter(function(x){ return !x.u.kurucu && !x.u.vefat && x.bekliyor; }).sort(sira);
     var anisina = hepsi.filter(function(x){ return x.u.vefat; });
-    var h = '<div class="cards" style="margin-top:22px;">' + aktif.concat(kurucu).map(kart).join('') + '</div>';
+    var h = '<div class="cards" style="margin-top:22px;">' + kurucu.concat(aktif).map(kart).join('') + '</div>';
     if (bekl.length) h += '<div class="ayrac">Dönüş bekleniyor</div><div class="cards">' + bekl.map(kart).join('') + '</div>';
     if (anisina.length) h += '<div class="ayrac">Anısına</div><div class="cards">' + anisina.map(kart).join('') + '</div>';
     document.getElementById('uyeler').innerHTML = h;
